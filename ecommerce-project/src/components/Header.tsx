@@ -2,7 +2,16 @@
  
  
  import './header.css';
- export function Header({ cart }) {
+
+   type HeaderProps = {
+  cart:{
+  productId:string;
+  quantity:number;
+  deliveryOption:string;
+  }[];
+ }
+
+ export function Header({ cart }: HeaderProps ) {
        let totalQuantity = 0;
 
         cart.forEach((cartItem) => {
